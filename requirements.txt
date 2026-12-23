@@ -1,0 +1,7 @@
+Plaintext
+streamlit
+pandas
+geopy
+folium
+streamlit-folium
+requests
